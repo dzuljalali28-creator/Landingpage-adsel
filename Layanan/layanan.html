@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADSEL – 7 Layanan Utama</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="layanan.css">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Changa+One:ital@0;1&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+</style>
+</head>
+<body>
+<!-- ══ NAVBAR ══ -->
+<header class="navbar" id="navbar">
+  <nav class="navbar-logo">
+
+    <!-- Logo -->
+    <img src="/image/logo.png" alt="Logo" class="navbar-logo-img navbar-logo-img-desktop">
+    <img src="/image/logo.png" alt="Logo" class="navbar-logo-img navbar-logo-img-mobile">
+    <a href="/homepage/homepage.html" class="logo"><strong>DSEL</strong></a>
+
+    <!-- Search box (desktop - tengah) -->
+    <div class="navbar-search-box" id="search-box-desktop">
+      <input type="text" placeholder="Mencari...">
+      <button>Cari</button>
+    </div>
+
+    <!-- Menu (desktop) -->
+    <ul class="navbar-menu" id="navbar-menu">
+      <li><a href="/homepage/homepage.html">Beranda</a></li>
+      <li><a href="/Layanan/layanan.html">Layanan</a></li>
+      <li><a href="/Tentang/tentang.html">Tentang</a></li>
+      <li><a href="/Kontak/kontak.html">Kontak</a></li>
+    </ul>
+
+    <!-- Tombol mobile (kanan) -->
+    <div class="navbar-right">
+      <button class="icon-btn" id="search-toggle" aria-label="Buka pencarian"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#fff"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></button>
+      <button class="icon-btn icon-btn--hamburger" id="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span class="hamburger" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+
+    <!-- Search bar mobile -->
+    <div class="navbar-search-mobile" id="search-mobile" role="region" aria-label="Pencarian">
+      <form class="navbar-search-form" autocomplete="off">
+        <div class="navbar-search-box navbar-search-box--mobile">
+          <input type="search" id="search-input-mobile" placeholder="Mencari..." />
+          <button type="submit">Cari</button>
+        </div>
+      </form>
+    </div>
+
+  </nav>
+</header>
+
+<!-- ══ SERVICES ══ -->
+<section class="services">
+  <div class="section-header">
+    <div class="section-title-group">
+      <div class="section-label">— Portfolio Layanan</div>
+      <h2 class="section-title">7 Layanan <span>Utama</span></h2>
+    </div>
+    <p class="section-desc">Setiap layanan dirancang untuk menjawab kebutuhan spesifik — bukan solusi generik, tapi jawaban nyata untuk tantangan nyata.</p>
+  </div>
+
+  <div class="cards-grid">
+
+    <!-- 1 – PSB HALO -->
+    <div class="card wide c1" style="--delay:.1s">
+      <div class="card-inner" style="animation-delay:.1s">
+        <div class="card-bar"></div>
+        <div class="card-body">
+          <div class="card-number">01 — Pascabayar Premium</div>
+          <div class="card-icon">📱</div>
+          <div class="card-category">PSB Telkomsel Halo</div>
+          <div class="card-title">Koneksi Pascabayar<br>Tanpa Batas Kejutan</div>
+          <div class="card-tagline">"Nikmati layanan premium Telkomsel Halo — kendali penuh atas tagihan Anda"</div>
+          <div class="card-desc">Daftar Telkomsel Halo dengan mudah. Layanan pascabayar terpercaya untuk pribadi dan kebutuhan bisnis, dengan jaminan kualitas jaringan terluas di Indonesia.</div>
+          <div class="card-services">
+            <div class="svc"><div class="svc-bullet"></div><span>Pendaftaran Halo perorangan & bisnis, cepat tanpa ribet</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Aktivasi nomor & upgrade/downgrade paket sesuai kebutuhan</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Perubahan data & konsultasi produk oleh tim ahli</span></div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="#" class="card-cta">Daftar Sekarang <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <span class="card-tag">Pascabayar</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 – PSB INDIHOME -->
+    <div class="card wide c2" style="--delay:.15s">
+      <div class="card-inner" style="animation-delay:.15s">
+        <div class="card-bar"></div>
+        <div class="card-body">
+          <div class="card-number">02 — Internet Rumah & Bisnis</div>
+          <div class="card-icon">🏠</div>
+          <div class="card-category">PSB Telkomsel IndiHome</div>
+          <div class="card-title">Internet Fiber Optik<br>untuk Seluruh Keluarga</div>
+          <div class="card-tagline">"Internet kencang, TV lengkap, telepon rumah — semua dalam satu paket hemat"</div>
+          <div class="card-desc">Hadirkan koneksi fiber optik IndiHome ke rumah atau kantor Anda. Streaming tanpa buffer, video call jernih, dan hiburan digital tak terbatas.</div>
+          <div class="card-services">
+            <div class="svc"><div class="svc-bullet"></div><span>Pendaftaran baru termasuk survei & instalasi profesional</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Aktivasi Internet, TV Interaktif & Telepon Rumah</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Migrasi, upgrade paket & konsultasi produk IndiHome</span></div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="#" class="card-cta">Pasang IndiHome <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <span class="card-tag">Fiber Optik</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 – OUTLET ADSEL -->
+    <div class="card c3" style="--delay:.2s">
+      <div class="card-inner" style="animation-delay:.2s">
+        <div class="card-bar"></div>
+        <div class="card-body">
+          <div class="card-number">03 — Gerai Fisik</div>
+          <div class="card-icon">🏪</div>
+          <div class="card-category">Outlet ADSEL</div>
+          <div class="card-title">Hadir di Dekat Anda</div>
+          <div class="card-tagline">"Semua kebutuhan telekomunikasi, tersedia langsung di gerai terdekat"</div>
+          <div class="card-desc">Gerai fisik ADSEL yang tersebar luas — kunjungi dan dapatkan layanan lengkap dari tim ramah dan profesional.</div>
+          <div class="card-services">
+            <div class="svc"><div class="svc-bullet"></div><span>Layanan Halo & IndiHome lengkap satu tempat</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Penjualan produk, paket & harga resmi</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Pembayaran tagihan & top up pulsa/data</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Konsultasi & penanganan keluhan langsung</span></div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="#" class="card-cta">Temukan Outlet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <span class="card-tag">Walk-in</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 – OUTLET MOBILE -->
+    <div class="card c4" style="--delay:.25s">
+      <div class="card-inner" style="animation-delay:.25s">
+        <div class="card-bar"></div>
+        <div class="card-body">
+          <div class="card-number">04 — Layanan Bergerak</div>
+          <div class="card-icon">🚚</div>
+          <div class="card-category">Outlet ADSEL Mobile</div>
+          <div class="card-title">Kami yang Datang ke Anda</div>
+          <div class="card-tagline">"Di event, komunitas, atau kantor Anda — kami hadir kapan pun dibutuhkan"</div>
+          <div class="card-desc">Tim ADSEL Mobile siap hadir langsung ke lokasi Anda. Lebih dekat, lebih cepat, menjangkau lebih banyak pelanggan di mana pun mereka berada.</div>
+          <div class="card-services">
+            <div class="svc"><div class="svc-bullet"></div><span>Layanan On The Spot di lokasi pilihan Anda</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Pendaftaran & aktivasi Halo/IndiHome langsung jadi</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Hadir di event, perusahaan, sekolah & komunitas</span></div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="#" class="card-cta">Undang Tim Kami <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <span class="card-tag">Mobile</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 – ADSEL SOLUTION -->
+    <div class="card wide c5" style="--delay:.3s">
+      <div class="card-inner" style="animation-delay:.3s">
+        <div class="card-bar"></div>
+        <div class="card-body">
+          <div class="card-number">05 — Korporasi & Enterprise</div>
+          <div class="card-icon">🤝</div>
+          <div class="card-category">ADSEL Solution</div>
+          <div class="card-title">Transformasi Digital<br>Bisnis Anda Dimulai di Sini</div>
+          <div class="card-tagline">"End-to-end dari jaringan hingga sistem digital — dirancang sesuai kebutuhan korporasi Anda"</div>
+          <div class="card-desc">Solusi telekomunikasi enterprise yang terintegrasi dan skalabel. Kami merancang, membangun, dan mengimplementasikan infrastruktur digital yang mendukung pertumbuhan bisnis jangka panjang.</div>
+          <div class="card-services">
+            <div class="svc"><div class="svc-bullet"></div><span>Solusi telekomunikasi korporasi yang terintegrasi & skalabel</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Pembangunan infrastruktur & jaringan bisnis profesional</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Solusi Digital & IT, IoT dan Smart Solution</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Konsultasi & implementasi oleh tim berpengalaman</span></div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="#" class="card-cta">Konsultasi Gratis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <span class="card-tag">Enterprise</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 – STUDENT SELULER -->
+    <div class="card c6" style="--delay:.35s">
+      <div class="card-inner" style="animation-delay:.35s">
+        <div class="card-bar"></div>
+        <div class="card-body">
+          <div class="card-number">06 — Pelajar & Pendidikan</div>
+          <div class="card-icon">🎓</div>
+          <div class="card-category">Student Seluler</div>
+          <div class="card-title">Digital untuk Generasi Penerus Bangsa</div>
+          <div class="card-tagline">"Solusi digital terjangkau, eksklusif untuk pelajar & mahasiswa Indonesia"</div>
+          <div class="card-desc">Program khusus untuk pelajar, mahasiswa, dan institusi pendidikan — karena akses digital yang merata adalah fondasi kemajuan generasi bangsa.</div>
+          <div class="card-services">
+            <div class="svc"><div class="svc-bullet"></div><span>Paket eksklusif pelajar dengan harga terjangkau</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Kartu pelajar, verifikasi & edukasi digital</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Internet sekolah & program kolaborasi pendidikan</span></div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="#" class="card-cta">Daftar Program <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <span class="card-tag">Edu-Tech</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 – SELLINK -->
+    <div class="card wide c7" style="--delay:.4s">
+      <div class="card-inner" style="animation-delay:.4s">
+        <div class="card-bar"></div>
+        <div class="card-body">
+          <div class="card-number">07 — Infrastruktur WiFi & Bisnis</div>
+          <div class="card-icon">📶</div>
+          <div class="card-category">SelLink</div>
+          <div class="card-title">Bangun Bisnis WiFi Anda<br>Bersama Mitra Terpercaya</div>
+          <div class="card-tagline">"Connecting Opportunities — dari RT/RW hingga kawasan bisnis, kami siap membangun bersama Anda"</div>
+          <div class="card-desc">Jadilah mitra pengadaan infrastruktur WiFi ADSEL. Solusi lengkap mulai dari instalasi jaringan, sistem voucher, hingga monitoring 24/7 untuk berbagai segmen — rumah, sekolah, UMKM, hingga kawasan komersial.</div>
+          <div class="card-services">
+            <div class="svc"><div class="svc-bullet"></div><span>Pengadaan & pemasangan infrastruktur WiFi profesional</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>RT/RW Net & hotspot area untuk lingkungan & komunitas</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>WiFi Sekolah, WiFi Desa & Internet UMKM</span></div>
+            <div class="svc"><div class="svc-bullet"></div><span>Sistem voucher WiFi & monitoring jaringan 24/7</span></div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="#" class="card-cta">Jadi Mitra ADSEL <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <span class="card-tag">WiFi Bisnis</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /cards-grid -->
+</section>
+
+<section class="manifesto">
+  <div class="manifesto-grid-bg"></div>
+  <div class="manifesto-inner">
+    <div class="manifesto-rows">
+      <div>
+        <div class="mrow-label">— Nilai Utama Kami</div>
+        <div class="pill-row">
+          <div class="pill"><div class="pdot" style="background:var(--c1)"></div>Layanan Terintegrasi</div>
+          <div class="pill"><div class="pdot" style="background:var(--c2)"></div>Jaringan Luas</div>
+          <div class="pill"><div class="pdot" style="background:var(--c4)"></div>Inovasi Berkelanjutan</div>
+          <div class="pill"><div class="pdot" style="background:var(--c5)"></div>Kepuasan Pelanggan</div>
+        </div>
+      </div>
+      <div>
+        <div class="mrow-label">— Target Pelanggan</div>
+        <div class="pill-row">
+          <div class="pill"><div class="pdot" style="background:var(--c1)"></div>Perorangan & Keluarga</div>
+          <div class="pill"><div class="pdot" style="background:var(--c6)"></div>Pelajar & Mahasiswa</div>
+          <div class="pill"><div class="pdot" style="background:var(--c2)"></div>UMKM & Bisnis</div>
+          <div class="pill"><div class="pdot" style="background:var(--c5)"></div>Korporasi & Enterprise</div>
+          <div class="pill"><div class="pdot" style="background:var(--c7)"></div>Instansi & Komunitas</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="manifesto-bar">
+      <div class="brand-lockup">
+        <div class="brand-name"><span>A</span>DSEL</div>
+        <div class="brand-divider"></div>
+        <div class="brand-tagline">Solusi Telekomunikasi<br>Terintegrasi</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<script src="index.js"></script>
+</body>
+</html>
